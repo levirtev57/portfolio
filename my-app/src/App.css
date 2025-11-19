@@ -1,0 +1,8 @@
+.gradient-text {
+  background: linear-gradient(to right, #c813ce, #5972e6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body {
+  padding-top: 90px;  /* same as navbar height */
+}
